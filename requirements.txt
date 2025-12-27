@@ -1,0 +1,5 @@
+Pillow>=9.0.0
+pillow-heif>=0.7.0
+moviepy>=1.0.3
+tqdm>=4.65.0
+PyQt6>=6.4.0 

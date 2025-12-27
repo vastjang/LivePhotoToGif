@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Build files
+build/
+dist/
+output/
+*.spec
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+temp_*/
+LivePhotos_GIF_*/
+
+# PyInstaller
+*.spec
+
+# Compiled files
+*.exe
+*.dll
+*.pyd
+
+# Project specific
+*.gif
+*.mov
+*.MOV
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+
